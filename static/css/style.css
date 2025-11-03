@@ -1,0 +1,116 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f3e8ff);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+button, input[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #1e3a8a;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+h1, h2 {
+    color: #1e3a8a;
+}
+
+.flash {
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 10px;
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.comment-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.replies {
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+.reply-card {
+    background: #f8fafc;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 8px;
+    border-left: 3px solid #2563eb;
+}
+
+.reply-form textarea {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.reply-btn {
+    background: none;
+    color: #2563eb;
+    border: none;
+    font-size: 0.9em;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.reply-btn:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none;
+}
